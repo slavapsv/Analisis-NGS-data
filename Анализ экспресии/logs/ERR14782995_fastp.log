@@ -1,0 +1,49 @@
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 36132186
+total bases: 5455960086
+Q20 bases: 5213140899(95.5495%)
+Q30 bases: 4876686141(89.3827%)
+
+Read2 before filtering:
+total reads: 36132186
+total bases: 5455960086
+Q20 bases: 5110736761(93.6725%)
+Q30 bases: 4686662881(85.8999%)
+
+Read1 after filtering:
+total reads: 35545840
+total bases: 5262148106
+Q20 bases: 5067725948(96.3053%)
+Q30 bases: 4754248485(90.3481%)
+
+Read2 aftering filtering:
+total reads: 35545840
+total bases: 5262432591
+Q20 bases: 4985232929(94.7325%)
+Q30 bases: 4587472269(87.174%)
+
+Filtering result:
+reads passed filter: 71091680
+reads failed due to low quality: 1163210
+reads failed due to too many N: 398
+reads failed due to too short: 9084
+reads with adapter trimmed: 5649338
+bases trimmed due to adapters: 213096798
+
+Duplication rate: 26.0958%
+
+Insert size peak (evaluated by paired-end reads): 270
+
+JSON report: kallisto/ERR14782995.fastp.json
+HTML report: kallisto/ERR14782995.fastp.html
+
+fastp -i raw/ERR14782995_1.fastq -I raw/ERR14782995_2.fastq -o trimmed/ERR14782995/ERR14782995_R1.fastq.gz -O trimmed/ERR14782995/ERR14782995_R2.fastq.gz --thread 4 --detect_adapter_for_pe --html kallisto/ERR14782995.fastp.html --json kallisto/ERR14782995.fastp.json 
+fastp v0.20.1, time used: 421 seconds

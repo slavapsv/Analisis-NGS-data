@@ -1,0 +1,47 @@
+Detecting adapter sequence for read1...
+CACACACACACACACACACACACACACACACACACACACACACACACACACACACACACA
+
+Detecting adapter sequence for read2...
+No adapter detected for read2
+
+Read1 before filtering:
+total reads: 18973541
+total bases: 2865004691
+Q20 bases: 2722321189(95.0198%)
+Q30 bases: 2536469737(88.5328%)
+
+Read2 before filtering:
+total reads: 18973541
+total bases: 2865004691
+Q20 bases: 2631424281(91.8471%)
+Q30 bases: 2376815894(82.9603%)
+
+Read1 after filtering:
+total reads: 18594000
+total bases: 2743449535
+Q20 bases: 2636065822(96.0858%)
+Q30 bases: 2465863808(89.8819%)
+
+Read2 aftering filtering:
+total reads: 18594000
+total bases: 2744396930
+Q20 bases: 2558415968(93.2232%)
+Q30 bases: 2321125601(84.5769%)
+
+Filtering result:
+reads passed filter: 37188000
+reads failed due to low quality: 726342
+reads failed due to too many N: 156
+reads failed due to too short: 32584
+reads with adapter trimmed: 2515272
+bases trimmed due to adapters: 129507169
+
+Duplication rate: 20.4001%
+
+Insert size peak (evaluated by paired-end reads): 271
+
+JSON report: kallisto/ERR14782964.fastp.json
+HTML report: kallisto/ERR14782964.fastp.html
+
+fastp -i raw/ERR14782964_1.fastq -I raw/ERR14782964_2.fastq -o trimmed/ERR14782964/ERR14782964_R1.fastq.gz -O trimmed/ERR14782964/ERR14782964_R2.fastq.gz --thread 4 --detect_adapter_for_pe --html kallisto/ERR14782964.fastp.html --json kallisto/ERR14782964.fastp.json 
+fastp v0.20.1, time used: 217 seconds

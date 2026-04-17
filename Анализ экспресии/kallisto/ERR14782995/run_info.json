@@ -1,0 +1,13 @@
+{
+	"n_targets": 4,
+	"n_bootstraps": 0,
+	"n_processed": 35545840,
+	"n_pseudoaligned": 48552,
+	"n_unique": 48521,
+	"p_pseudoaligned": 0.1,
+	"p_unique": 0.1,
+	"kallisto_version": "0.46.2",
+	"index_version": 10,
+	"start_time": "Wed Apr 15 20:06:02 2026",
+	"call": "kallisto quant -i index/transcripts.idx -o kallisto/ERR14782995 -t 4 trimmed/ERR14782995/ERR14782995_R1.fastq.gz trimmed/ERR14782995/ERR14782995_R2.fastq.gz"
+}

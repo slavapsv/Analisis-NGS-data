@@ -1,0 +1,15 @@
+
+[quant] fragment length distribution will be estimated from the data
+[index] k-mer length: 31
+[index] number of targets: 4
+[index] number of k-mers: 40,013
+[index] number of equivalence classes: 11
+[quant] running in paired-end mode
+[quant] will process pair 1: trimmed/ERR14782995/ERR14782995_R1.fastq.gz
+                             trimmed/ERR14782995/ERR14782995_R2.fastq.gz
+[quant] finding pseudoalignments for the reads ... done
+[quant] processed 35,545,840 reads, 48,552 reads pseudoaligned
+[quant] estimated average fragment length: 208.317
+[   em] quantifying the abundances ... done
+[   em] the Expectation-Maximization algorithm ran for 52 rounds
+
